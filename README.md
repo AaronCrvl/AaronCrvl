@@ -1,6 +1,6 @@
 # Hi!
 
-I'm on the path to becoming a **Full Stack Developer**, currently working as a **Junior C# Developer**.
+I'm on the path to becoming a **Full Stack Developer**, currently working as a **C# Developer**.
 
 🎓 I studied **Software Engineering** at [UFMG (Universidade Federal de Minas Gerais)](https://www.ufmg.br) for 5 years and **Analysis and Software Development** at [PUC Minas](https://www.pucminas.br).
 
