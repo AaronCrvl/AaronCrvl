@@ -2,14 +2,14 @@
 
 I'm on the path to becoming a **Full Stack Developer**, currently working as a **Junior C# Developer**.
 
-🎓 I studied **Software Engineering** at [UFMG (Universidade Federal de Minas Gerais)](https://www.ufmg.br) for 5 years and am currently pursuing **Analysis and Software Development** at [PUC Minas](https://www.pucminas.br).
+🎓 I studied **Software Engineering** at [UFMG (Universidade Federal de Minas Gerais)](https://www.ufmg.br) for 5 years and **Analysis and Software Development** at [PUC Minas](https://www.pucminas.br).
 
 <br/>
 
 ## 🚀 What I'm Up To
 
 - 🎯 Working on **Full Stack Projects**  
-- 🧠 Currently learning **Next.js**
+- 🧠 Currently learning **Azure Web Platform**
 
 <br/>
 
