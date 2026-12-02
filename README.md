@@ -10,13 +10,16 @@ I'm on the path to becoming a **Full Stack Developer**, currently working as a *
 
 - 🎯 Working on **Full Stack Projects**  
 - 🧠 Currently learning **Azure Web Platform**
+- 🤖 Building [CYRP](https://github.com/AaronCrvl/CYRP), an AI-powered meeting assistant
+- 🧩 Practicing design patterns in [DesignPatterns](https://github.com/AaronCrvl/DesignPatterns)
+- 🔍 Reverse engineering games in [ReversingEverything](https://github.com/AaronCrvl/ReversingEverything)
 
 <br/>
 
 ## 📊 GitHub Stats
 
 <div align="center" style="display: flex; justify-content: center; gap: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AaronCrvl&theme=bear&show_icons=true&hide_border=true&layout=compact" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AaronCrvl&theme=bear" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AaronCrvl&theme=bear&hide_border=true" />  
 </div>
 
@@ -30,7 +33,7 @@ I'm on the path to becoming a **Full Stack Developer**, currently working as a *
       <tr>
         <td>
           <h5>🧪 Tools / Deploy</h5>
-          <img src="https://skillicons.dev/icons?i=postman,vercel,githubactions" />
+          <img src="https://skillicons.dev/icons?i=postman,vercel,githubactions,linux" />
         </td>
         <td>
           <h5>📁 Version Control</h5>
@@ -44,7 +47,7 @@ I'm on the path to becoming a **Full Stack Developer**, currently working as a *
       <tr>
         <td>
           <h5>🌐 Frontend</h5>
-          <img src="https://skillicons.dev/icons?i=js,ts,react,next,tailwind" />
+          <img src="https://skillicons.dev/icons?i=js,ts,react,next,vite,tailwind" />
         </td>
         <td>
           <h5>⚙️ Backend</h5>
