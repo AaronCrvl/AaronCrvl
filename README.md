@@ -25,16 +25,6 @@ I'm on the path to becoming a **Full Stack Developer**, currently working as a *
 
 <br/>
 
-## 🧮 LeetCode Stats
-
-<div align="center">
-  <a href="https://leetcode.com/u/AaronCrvl/">
-    <img src="https://leetcard.jacoblin.cool/AaronCrvl?theme=dark&font=Baloo_2&ext=heatmap" alt="LeetCode Stats" />
-  </a>
-</div>
-
-<br/>
-
 ## 🛠️ Tech Stack
 
 <div align="center">
